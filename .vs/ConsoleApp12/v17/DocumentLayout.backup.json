@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\teymurrj\\source\\repos\\ConsoleApp12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAEC25FC-1026-4A77-9F9B-C28470EA1F1E}|ConsoleApp12\\ConsoleApp12.csproj|c:\\users\\teymurrj\\source\\repos\\consoleapp12\\consoleapp12\\exceptions\\productcountiszeroexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAEC25FC-1026-4A77-9F9B-C28470EA1F1E}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\exceptions\\productcountiszeroexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAEC25FC-1026-4A77-9F9B-C28470EA1F1E}|ConsoleApp12\\ConsoleApp12.csproj|c:\\users\\teymurrj\\source\\repos\\consoleapp12\\consoleapp12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAEC25FC-1026-4A77-9F9B-C28470EA1F1E}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAEC25FC-1026-4A77-9F9B-C28470EA1F1E}|ConsoleApp12\\ConsoleApp12.csproj|c:\\users\\teymurrj\\source\\repos\\consoleapp12\\consoleapp12\\exceptions\\capacitylimitexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAEC25FC-1026-4A77-9F9B-C28470EA1F1E}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\exceptions\\capacitylimitexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAEC25FC-1026-4A77-9F9B-C28470EA1F1E}|ConsoleApp12\\ConsoleApp12.csproj|c:\\users\\teymurrj\\source\\repos\\consoleapp12\\consoleapp12\\exceptions\\nothfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAEC25FC-1026-4A77-9F9B-C28470EA1F1E}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\exceptions\\nothfound.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductCountIsZeroException.cs",
+              "DocumentMoniker": "C:\\Users\\teymurrj\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Exceptions\\ProductCountIsZeroException.cs",
+              "RelativeDocumentMoniker": "ConsoleApp12\\Exceptions\\ProductCountIsZeroException.cs",
+              "ToolTip": "C:\\Users\\teymurrj\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Exceptions\\ProductCountIsZeroException.cs",
+              "RelativeToolTip": "ConsoleApp12\\Exceptions\\ProductCountIsZeroException.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:11:34.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CapacityLimitException.cs",
+              "DocumentMoniker": "C:\\Users\\teymurrj\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Exceptions\\CapacityLimitException.cs",
+              "RelativeDocumentMoniker": "ConsoleApp12\\Exceptions\\CapacityLimitException.cs",
+              "ToolTip": "C:\\Users\\teymurrj\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Exceptions\\CapacityLimitException.cs",
+              "RelativeToolTip": "ConsoleApp12\\Exceptions\\CapacityLimitException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:11:13.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NothFound.cs",
+              "DocumentMoniker": "C:\\Users\\teymurrj\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Exceptions\\NothFound.cs",
+              "RelativeDocumentMoniker": "ConsoleApp12\\Exceptions\\NothFound.cs",
+              "ToolTip": "C:\\Users\\teymurrj\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Exceptions\\NothFound.cs",
+              "RelativeToolTip": "ConsoleApp12\\Exceptions\\NothFound.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:10:45.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\teymurrj\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp12\\Program.cs",
+              "ToolTip": "C:\\Users\\teymurrj\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Program.cs",
+              "RelativeToolTip": "ConsoleApp12\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T13:03:23.051Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
